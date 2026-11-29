@@ -1,0 +1,15 @@
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\bin\Debug\net10.0\lecture 3.exe
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\bin\Debug\net10.0\lecture 3.deps.json
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\bin\Debug\net10.0\lecture 3.runtimeconfig.json
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\bin\Debug\net10.0\lecture 3.dll
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\bin\Debug\net10.0\lecture 3.pdb
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.GeneratedMSBuildEditorConfig.editorconfig
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.AssemblyInfoInputs.cache
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.AssemblyInfo.cs
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.csproj.CoreCompileInputs.cache
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.dll
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\refint\lecture 3.dll
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.pdb
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.genruntimeconfig.cache
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\ref\lecture 3.dll
+D:\back-endشرح  تراك\lecture 3 C# basics\lecture 3\lecture 3\obj\Debug\net10.0\lecture 3.csproj.Up2Date
